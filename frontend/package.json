@@ -21,7 +21,7 @@
 		"@angular/platform-browser": "^22.3.3",
 		"@angular/router": "^22.3.3",
 		"@fontsource/noto-color-emoji": "^5.3.4",
-		"@jsverse/transloco": "^8.4.0",
+		"@jsverse/transloco": "^8.4.1",
 		"@primeuix/themes": "^3.1.1",
 		"emojibase-data": "^18.0.0",
 		"primeicons": "^8.1.0",
@@ -36,7 +36,7 @@
 		"@eslint/js": "^10.0.1",
 		"angular-eslint": "22.8.0",
 		"baseline-browser-mapping": "^2.11.44",
-		"eslint": "^10.16.0",
+		"eslint": "^10.17.0",
 		"typescript-eslint": "8.75.0"
 	}
 }
