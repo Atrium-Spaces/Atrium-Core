@@ -13,13 +13,13 @@
 	"private": true,
 	"dependencies": {
 		"@angular-eslint/builder": "^22.8.0",
-		"@angular/animations": "^22.3.3",
-		"@angular/common": "^22.3.3",
-		"@angular/compiler": "^22.3.3",
-		"@angular/core": "^22.3.3",
-		"@angular/forms": "^22.3.3",
-		"@angular/platform-browser": "^22.3.3",
-		"@angular/router": "^22.3.3",
+		"@angular/animations": "^22.3.4",
+		"@angular/common": "^22.3.4",
+		"@angular/compiler": "^22.3.4",
+		"@angular/core": "^22.3.4",
+		"@angular/forms": "^22.3.4",
+		"@angular/platform-browser": "^22.3.4",
+		"@angular/router": "^22.3.4",
 		"@fontsource/noto-color-emoji": "^5.3.4",
 		"@jsverse/transloco": "^8.4.1",
 		"@primeuix/themes": "^3.1.1",
@@ -32,10 +32,10 @@
 	"devDependencies": {
 		"@angular/build": "^22.3.2",
 		"@angular/cli": "^22.3.2",
-		"@angular/compiler-cli": "^22.3.3",
+		"@angular/compiler-cli": "^22.3.4",
 		"@eslint/js": "^10.0.1",
 		"angular-eslint": "22.8.0",
-		"baseline-browser-mapping": "^2.11.44",
+		"baseline-browser-mapping": "^2.11.45",
 		"eslint": "^10.17.0",
 		"typescript-eslint": "8.76.0"
 	}
